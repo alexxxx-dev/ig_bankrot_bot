@@ -1,0 +1,5 @@
+sessions/
+logs/
+__pycache__/
+data/usernames.txt
+data/progress.json

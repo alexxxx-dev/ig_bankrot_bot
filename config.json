@@ -1,0 +1,25 @@
+{
+  "session_dir": "sessions",
+  "input_comments_file": "data/comments_sample.json",
+  "output_usernames_file": "data/usernames.txt",
+  "progress_file": "data/progress.json",
+  "direct_listener": {
+    "enabled": true,
+    "poll_interval": 60
+  },
+  "telegram": {
+    "enabled": false,
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "accounts": [
+    {
+      "number": 1,
+      "username": "your_instagram_login",
+      "password": "",
+      "session_file": "sessions/account1.json",
+      "sessionid": "",
+      "proxy": null
+    }
+  ]
+}

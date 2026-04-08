@@ -1,0 +1,16 @@
+{
+  "generated_at": 0,
+  "count": 2,
+  "comments": [
+    {
+      "username": "example_user_1",
+      "text": "Пример комментария",
+      "created_at": 0
+    },
+    {
+      "username": "example_user_2",
+      "text": "Еще один пример",
+      "created_at": 0
+    }
+  ]
+}
